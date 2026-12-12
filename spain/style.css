@@ -1,36 +1,175 @@
-nav{
-  padding:5px
-}
-nav a{
-  color:white;
-  margin:0 10px 0 10px;
-  display:inline-block;
-  width:20%;
-  text-align:center;
+nav {
+  background-color: #aa151b;
+  padding: 15px;
+  border-radius: 8px;
+  display:flex;
 }
 
-/* Challenge 7: Make the font for all elements Arial */
+nav a {
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  flex:1;
+  text-align: center;
+}
+
+nav a:hover {
+  background-color: #f1bf00;
+  color: black;
+  border-bottom: none;
+}
 *{
   font-family:Arial;
 }
-/* Challenge 8: Remove the underline for all hyperlinks */
+
 a{
   text-decoration:none;
 }
-/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
-nav:a:hover{
-  border-bottom:2px solid black;
-}
-/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
-.banner{
-  color:white;
-  background-color:blue;
-}
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 
-*{
-  background-color:purple;
+
+.banner {
+  background-color: #f1bf00;
+  padding: 20px;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 25px;
+  border-radius: 10px;
 }
-nav{
-  color:white;
+
+.banner h1 {
+  font-size:50px;
+  color: #aa151b;
+}
+.banner h2{
+  font-size: 40px;
+}
+body{
+  background-color:bisque;
+}
+.container{
+  display:flex;
+}
+p{
+  color:black;
+}
+.container{
+  color:black;
+}
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.paragraph{
+  width: 30%;
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  line-height: 2;
+  padding: 2%;
+}
+
+.img1 {
+  width: 30%;
+  height: 300px;
+  flex:1;
+}
+.img2 {
+  width: 30%;
+  height: 300px;
+  flex:1;
+  text-align: right;
+}
+footer{
+  text-align: center;
+}
+.main2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
+
+.img3 {
+  width: 35%;
+  height: 540px;
+  flex: 1;
+}
+
+.paragraph2 {
+  width: 30%;
+  flex: 1;
+  text-align: center;
+  margin: 0;
+  line-height: 2;
+}
+
+.img4 {
+  width: 35%;
+  height: 540px;
+  flex: 1;
+}
+  .main3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.img5{
+  width: 35%;
+  height: 540px;
+  flex: 1;
+}
+  .paragraph3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 30%;
+  flex: 1;
+}
+.img6{
+  width: 35%;
+  height: 540px;
+  flex: 1;
+}
+.main4{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.img7{
+  width: 30%;
+  height: 540px;
+  flex: 1;
+}
+.paragraph4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 30%;
+  flex: 1;
+}
+.img8{
+  width: 30%;
+  height: 540px;
+  flex: 1;
+}
+img{
+  border-radius: 12px;
+  box-shadow: 4px 4px 10px gray;
+}
+img:hover{
+  transform: scale(1.03);
+}
+p{
+  background-color: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 3px 3px 8px gray;
 }
