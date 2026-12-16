@@ -75,15 +75,17 @@ p{
 }
 
 .img1 {
-  width: 30%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex:1;
+  margin: 25px;
 }
 .img2 {
-  width: 30%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex:1;
   text-align: right;
+  margin: 25px;
 }
 footer{
   text-align: center;
@@ -97,9 +99,10 @@ footer{
 }
 
 .img3 {
-  width: 35%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex: 1;
+  margin: 25px;
 }
 
 .paragraph2 {
@@ -111,9 +114,10 @@ footer{
 }
 
 .img4 {
-  width: 35%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex: 1;
+  margin: 25px;
 }
   .main3 {
   display: flex;
@@ -122,9 +126,10 @@ footer{
   margin-right: 0;
 }
 .img5{
-  width: 35%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex: 1;
+  margin: 25px;
 }
   .paragraph3 {
   display: flex;
@@ -135,9 +140,10 @@ footer{
   flex: 1;
 }
 .img6{
-  width: 35%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex: 1;
+  margin: 25px;
 }
 .main4{
   display: flex;
@@ -146,9 +152,10 @@ footer{
   margin-right: 0;
 }
 .img7{
-  width: 30%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex: 1;
+  margin: 25px;
 }
 .paragraph4{
   display: flex;
@@ -159,9 +166,10 @@ footer{
   flex: 1;
 }
 .img8{
-  width: 30%;
-  height: 540px;
+  width: 25%;
+  height: 450px;
   flex: 1;
+  margin: 25px;
 }
 img{
   border-radius: 12px;
