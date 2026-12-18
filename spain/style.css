@@ -34,9 +34,9 @@ a{
   background-color: #f1bf00;
   padding: 20px;
   text-align: center;
-  margin-top: 15px;
-  margin-bottom: 25px;
-  border-radius: 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 2px;
 }
 
 .banner h1 {
@@ -63,32 +63,28 @@ p{
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-right: 0;
 }
 .paragraph{
   width: 30%;
   flex: 1;
   text-align: center;
-  margin: 0;
   line-height: 2;
-  padding: 2%;
 }
 
 .img1 {
   width: 25%;
   height: 450px;
   flex:1;
-  margin: 25px;
 }
 .img2 {
   width: 25%;
   height: 450px;
   flex:1;
   text-align: right;
-  margin: 25px;
 }
 footer{
   text-align: center;
+  height:80%;
 }
 .main2 {
   display: flex;
@@ -102,7 +98,6 @@ footer{
   width: 25%;
   height: 450px;
   flex: 1;
-  margin: 25px;
 }
 
 .paragraph2 {
@@ -117,7 +112,6 @@ footer{
   width: 25%;
   height: 450px;
   flex: 1;
-  margin: 25px;
 }
   .main3 {
   display: flex;
@@ -129,7 +123,6 @@ footer{
   width: 25%;
   height: 450px;
   flex: 1;
-  margin: 25px;
 }
   .paragraph3 {
   display: flex;
@@ -143,7 +136,6 @@ footer{
   width: 25%;
   height: 450px;
   flex: 1;
-  margin: 25px;
 }
 .main4{
   display: flex;
@@ -155,7 +147,6 @@ footer{
   width: 25%;
   height: 450px;
   flex: 1;
-  margin: 25px;
 }
 .paragraph4{
   display: flex;
@@ -169,7 +160,6 @@ footer{
   width: 25%;
   height: 450px;
   flex: 1;
-  margin: 25px;
 }
 img{
   border-radius: 12px;
@@ -183,7 +173,4 @@ p{
   padding: 15px;
   border-radius: 12px;
   box-shadow: 3px 3px 8px gray;
-}
-img{
-  
 }
